@@ -62,14 +62,14 @@ A goal-tracking app with deposits, progress tracking, CRUD operations, and a cle
 A scroll-friendly experience showcasing destinations and personal adventures.  
 **Tech:** React, JSON Server, Netlify, Render  
 **Status:** Active  
-🔗 *Add link here when deployed*
+(https://traveljournala.netlify.app/)
 
 ---
 
-### 🔹 **Portfolio Website**
+### 🔹 **Weather timer app**
 A personal interactive showcase built with custom animations and smooth UI.  
 **Tech:** HTML, CSS, JS  
-🔗 *Add link here when deployed*
+(https://weather-timer.netlify.app/)
 
 ---
 
